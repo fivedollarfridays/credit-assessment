@@ -1,4 +1,4 @@
-version: 2.25.2
+version: 2.25.3
 project:
   name: My Project
   description: My Project project
@@ -36,6 +36,9 @@ models:
       default_effort: medium
   nayru: claude-sonnet-4-6
   vaivora: claude-opus-4-6
+  bellona: claude-sonnet-4-6
+  divona: claude-sonnet-4-6
+  laverna: claude-sonnet-4-6
 routing:
   by_complexity:
     trivial:
