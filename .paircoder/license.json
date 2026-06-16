@@ -1,0 +1,23 @@
+{
+  "payload": {
+    "version": "1.0",
+    "license_id": "b0e79144-091d-460d-a475-b068c2287316",
+    "email": "kmasty1@gmail.com",
+    "name": "KMasty",
+    "tier": "enterprise",
+    "type": "perpetual",
+    "issued_at": "2026-02-04T15:58:43.804688Z",
+    "expires_at": null,
+    "founder_number": 2,
+    "features": [
+      "basic_features",
+      "pro_features",
+      "team_features",
+      "enterprise_features",
+      "dedicated_support"
+    ],
+    "max_machines": 5,
+    "activated_machines": []
+  },
+  "signature": "CAMK8MSy017v/2zG5lIxa3i91eyYRiVDcc3rj9m75aKY1RL9tCSEGFheYn8LR+yvtkTH60nqPvDLL2TGvmq9hVnL/bMt+EvLWi+/tL6TzalDevQTXSBsR36nRloVbTN9m5cER5Bq4WGyDntbxbWwpes5aY9pqaiBhxkjfrQwuQyQNIW1PM2j2eAiNzl6xXD1oXAGnqVW5PQJn1lyR9snLZ+MuHg+3+QS9rvilOacbyEqXfW8kvL5vbj/2igq60OZr05R/rfzVogSaGbOFne+HdaxMIN0thUj/Lh2iyJttwaW59gHPvHOAdkm9OJ5KwK5cYfOnfYL9wrVPFgJkB+QAw=="
+}
